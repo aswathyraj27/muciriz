@@ -1,0 +1,1 @@
+dart analyze lib/models/ lib/state/ lib/data/mock_data.dart

@@ -1,0 +1,46 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate.log
+
+# IntelliJ Related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Visual Studio Code Related
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/.flutter-plugins-dependencies
+**/.flutter-plugins
+**/.packages
+**/.pub-cache/
+**/.pub/
+**/build/
+.dart_tool/
+
+# Android/Linux specific
+**/android/local.properties
+**/linux/flutter/ephemeral/
+**/linux/flutter/GeneratedPluginRegistrant.h
+**/linux/flutter/GeneratedPluginRegistrant.cc
+
+# Environment files
+.env*
+
+# Android signing / keystore
+*.jks
+*.keystore
+key.properties
+
+

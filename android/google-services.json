@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "173254918314",
+    "project_id": "muciriz",
+    "storage_bucket": "muciriz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:173254918314:android:4cac3020489cd62ef510d3",
+        "android_client_info": {
+          "package_name": "com.muciriz.customer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTrSgi3yASUKhEDHieT8t4SiHRbAxQ6Eo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
